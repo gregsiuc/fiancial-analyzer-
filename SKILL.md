@@ -7,13 +7,13 @@ description: Fetches and analyzes financial statements for public companies. Use
 
 ## Overview
 
-This skill pulls parsed financial statements from the Financial Modeling Prep API and provides plain-English analysis of company financials.
+This skill pulls parsed financial statements from the Alpha Vantage API and provides plain-English analysis of company financials.
 
 ## Requirements
 
 - Python 3 with `requests` package
-- Financial Modeling Prep API key (free tier: 250 requests/day)
-- Set your API key: `export FMP_API_KEY=your_key_here`
+- Alpha Vantage API key (free tier: 25 requests/day)
+- Create `.env` file with: `ALPHA_VANTAGE_API_KEY=your_key_here`
 
 ## How to Use
 
@@ -26,10 +26,10 @@ python fetch_financials.py AAPL
 ```
 
 This returns JSON with:
-- Income statement (last 4 years)
-- Balance sheet (last 4 years)
-- Cash flow statement (last 4 years)
-- Key financial ratios
+- Company overview (key stats, ratios, market cap)
+- Income statement (annual and quarterly)
+- Balance sheet (annual and quarterly)
+- Cash flow statement (annual and quarterly)
 
 ## Analysis Guidelines
 

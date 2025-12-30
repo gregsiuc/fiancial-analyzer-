@@ -3,7 +3,7 @@
 A Claude Code skill that pulls and analyzes financial statements for public companies.
 
 **Features:**
-- Fetches income statement, balance sheet, cash flow from Financial Modeling Prep API
+- Fetches income statement, balance sheet, cash flow from Alpha Vantage API
 - Provides plain-English analysis of key metrics
 - Calculates profitability, growth, and financial health indicators
 
@@ -31,20 +31,16 @@ Download this repo and place it in your project's `.claude/skills/financial-anal
 
 ## Setup
 
-1. Get a free API key from [Financial Modeling Prep](https://financialmodelingprep.com/developer)
+1. Get a free API key from [Alpha Vantage](https://www.alphavantage.co/support/#api-key)
 
-2. Set the environment variable:
-   ```bash
-   # Linux/Mac
-   export FMP_API_KEY=your_api_key_here
-
-   # Windows
-   set FMP_API_KEY=your_api_key_here
+2. Create a `.env` file in the skill directory:
+   ```
+   ALPHA_VANTAGE_API_KEY=your_api_key_here
    ```
 
-3. Install Python dependency:
+3. Install Python dependencies:
    ```bash
-   pip install requests
+   pip install requests python-dotenv
    ```
 
 ## Usage
